@@ -19,7 +19,6 @@ I'm an Applied Computer Science student interested in cybersecurity. I build han
 - **Security Tools** — Splunk, Nessus, Wireshark, Nmap
 - **Operating Systems** — Windows, Linux
 - **Virtualization** — VirtualBox
-- **Networking** — Networking fundamentals
 - **Version Control** — Git, GitHub
 
 ## Currently Learning
