@@ -16,9 +16,11 @@ I'm an Applied Computer Science student interested in cybersecurity. I build han
 ## Technical Toolkit
 
 - **Languages** — Python, SPL
-- **Security and networking** — Networking fundamentals, Splunk, Nessus, Wireshark
-- **Systems** — Linux, Windows, VirtualBox
-- **Development** — Git, GitHub
+- **Security Tools** — Splunk, Nessus, Wireshark, Nmap
+- **Operating Systems** — Windows, Linux
+- **Virtualization** — VirtualBox
+- **Networking** — Networking fundamentals
+- **Version Control** — Git, GitHub
 
 ## Currently Learning
 
