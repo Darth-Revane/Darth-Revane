@@ -15,11 +15,13 @@ I'm an Applied Computer Science student interested in cybersecurity. I build han
 
 ## Technical Toolkit
 
-- **Languages** — Python, SPL
-- **Security Tools** — Splunk, Nessus, Wireshark, Nmap
-- **Operating Systems** — Windows, Linux
+- **Languages & Scripting** — Python, SPL, PowerShell (Basic)
+- **Security Tools** — Splunk Enterprise, Nessus, Wireshark, Nmap
+- **Operating Systems** — Windows 11, Ubuntu Server
 - **Virtualization** — VirtualBox
+- **APIs** — VirusTotal, ThreatFox
 - **Version Control** — Git, GitHub
+- **Security Practices** — Log Analysis, Vulnerability Assessment, Risk Documentation
 
 ## Currently Learning
 
